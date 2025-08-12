@@ -1,0 +1,18 @@
+credentials:
+  usernames:
+    admin:
+      email: admin@fakenewsdetector.com
+      name: Admin User
+      password: $2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj/RK.s5uO.G # admin123
+    demo:
+      email: demo@fakenewsdetector.com
+      name: Demo User
+      password: $2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LewdBPj/RK.s5uO.G # demo123
+cookie:
+  expiry_days: 30
+  key: fake_news_detector_key
+  name: fake_news_detector_cookie
+preauthorized:
+  emails:
+  - admin@fakenewsdetector.com
+  - demo@fakenewsdetector.com
